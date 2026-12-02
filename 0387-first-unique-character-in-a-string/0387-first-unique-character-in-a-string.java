@@ -1,19 +1,21 @@
 class Solution {
     public int firstUniqChar(String s) {
-        ArrayList<Character> arr=new ArrayList<>();
+        int[] arr=new int[26];
         for(int i=0;i<s.length();i++){
-        arr.add(s.charAt(i));
+            int idx=s.charAt(i)-'a';
+            arr[idx]+=1;
         }
+        int ans=-1;
 
         for(int i=0;i<s.length();i++){
-            char ch=s.charAt(i);
-            arr.remove((Character) ch);
-            if(!arr.contains(ch)){
-                return i;
+            int idx=s.charAt(i)-'a';
+            if(arr[idx]==1){
+                ans=i;
+                break;
             }
-            arr.add(ch);
+
         }
-        return -1;
+        return ans;
         
     }
 }
