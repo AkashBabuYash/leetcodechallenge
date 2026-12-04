@@ -112,6 +112,7 @@ Happy Coding! 🚀
 | [1049-last-stone-weight-ii](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1049-last-stone-weight-ii) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2965-find-missing-and-repeated-values](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2965-find-missing-and-repeated-values) |
 | [3024-type-of-triangle](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/3024-type-of-triangle) |
 ## Dynamic Programming
@@ -310,6 +311,7 @@ Happy Coding! 🚀
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2965-find-missing-and-repeated-values](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2965-find-missing-and-repeated-values) |
 ## Divide and Conquer
 |  |
@@ -523,6 +525,7 @@ Happy Coding! 🚀
 | [0209-minimum-size-subarray-sum](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0239-sliding-window-maximum) |
 | [1004-max-consecutive-ones-iii](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1004-max-consecutive-ones-iii) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Prefix Sum
 |  |
 | ------- |
