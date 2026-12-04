@@ -9,7 +9,7 @@ class Solution {
 
         for (int i = 0; i < nums.length; i++) {
 
-            while (s.contains(nums[i])) {
+            while ((s.contains(nums[i])) || i - idx + 1 > k) {
                 s.remove(nums[idx]);
                 sum -= nums[idx];
                 idx++;
