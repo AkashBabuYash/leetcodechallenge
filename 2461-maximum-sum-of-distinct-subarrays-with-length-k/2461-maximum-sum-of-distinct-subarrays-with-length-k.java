@@ -18,11 +18,7 @@ class Solution {
             s.add(nums[i]);
             sum += nums[i];
 
-            if (i - idx + 1 > k) {
-                s.remove(nums[idx]);
-                sum -= nums[idx];
-                idx++;
-            }
+          
 
             if (i - idx + 1 == k) {
                 max = Math.max(max, sum);
