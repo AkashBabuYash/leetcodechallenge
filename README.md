@@ -291,6 +291,7 @@ Happy Coding! 🚀
 | [0387-first-unique-character-in-a-string](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0443-string-compression) |
 | [0572-subtree-of-another-tree](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0572-subtree-of-another-tree) |
+| [0824-goat-latin](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0824-goat-latin) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1392-longest-happy-prefix](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1392-longest-happy-prefix) |
 ## Hash Function
