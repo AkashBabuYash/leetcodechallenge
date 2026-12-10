@@ -81,6 +81,7 @@ Happy Coding! 🚀
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0169-majority-element) |
@@ -132,6 +133,7 @@ Happy Coding! 🚀
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0213-house-robber-ii) |
@@ -288,6 +290,7 @@ Happy Coding! 🚀
 | [0091-decode-ways](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0127-word-ladder) |
+| [0139-word-break](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0139-word-break) |
 | [0387-first-unique-character-in-a-string](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0443-string-compression) |
 | [0572-subtree-of-another-tree](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0572-subtree-of-another-tree) |
@@ -308,6 +311,7 @@ Happy Coding! 🚀
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0127-word-ladder](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0268-missing-number) |
@@ -473,6 +477,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0139-word-break) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Complete Knapsack
 |  |
@@ -574,6 +579,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0139-word-break) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -633,4 +639,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0278-first-bad-version) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
