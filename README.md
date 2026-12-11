@@ -291,6 +291,7 @@ Happy Coding! 🚀
 | [0125-valid-palindrome](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0139-word-break) |
+| [0205-isomorphic-strings](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0443-string-compression) |
 | [0572-subtree-of-another-tree](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0572-subtree-of-another-tree) |
@@ -313,6 +314,7 @@ Happy Coding! 🚀
 | [0128-longest-consecutive-sequence](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0347-top-k-frequent-elements) |
