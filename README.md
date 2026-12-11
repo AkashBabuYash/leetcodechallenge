@@ -284,6 +284,7 @@ Happy Coding! 🚀
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0014-longest-common-prefix) |
 | [0043-multiply-strings](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0043-multiply-strings) |
 | [0079-word-search](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0079-word-search) |
@@ -308,6 +309,7 @@ Happy Coding! 🚀
 | ------- |
 | [0001-two-sum](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0127-word-ladder](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0127-word-ladder) |
@@ -427,6 +429,7 @@ Happy Coding! 🚀
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0066-plus-one) |
