@@ -150,6 +150,7 @@ Happy Coding! 🚀
 | [0887-super-egg-drop](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0887-super-egg-drop) |
 | [0918-maximum-sum-circular-subarray](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0918-maximum-sum-circular-subarray) |
 | [1049-last-stone-weight-ii](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1049-last-stone-weight-ii) |
+| [1143-longest-common-subsequence](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1143-longest-common-subsequence) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Knapsack Problem
 |  |
@@ -302,6 +303,7 @@ Happy Coding! 🚀
 | [0572-subtree-of-another-tree](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0572-subtree-of-another-tree) |
 | [0824-goat-latin](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0824-goat-latin) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1143-longest-common-subsequence](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1143-longest-common-subsequence) |
 | [1392-longest-happy-prefix](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1392-longest-happy-prefix) |
 ## Hash Function
 |  |
@@ -690,4 +692,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
