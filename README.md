@@ -114,6 +114,7 @@ Happy Coding! 🚀
 | [1004-max-consecutive-ones-iii](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1004-max-consecutive-ones-iii) |
 | [1049-last-stone-weight-ii](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1049-last-stone-weight-ii) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -358,6 +359,7 @@ Happy Coding! 🚀
 | [0455-assign-cookies](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0455-assign-cookies) |
 | [0646-maximum-length-of-pair-chain](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0646-maximum-length-of-pair-chain) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [3024-type-of-triangle](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/3024-type-of-triangle) |
 ## Heap (Priority Queue)
 |  |
