@@ -444,6 +444,7 @@ Happy Coding! 🚀
 | [0268-missing-number](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0268-missing-number) |
 | [0887-super-egg-drop](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/0887-super-egg-drop) |
 | [1185-day-of-the-week](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1185-day-of-the-week) |
+| [1551-minimum-operations-to-make-array-equal](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/2965-find-missing-and-repeated-values) |
 | [3024-type-of-triangle](https://github.com/AkashBabuYash/leetcodechallenge/tree/master/3024-type-of-triangle) |
