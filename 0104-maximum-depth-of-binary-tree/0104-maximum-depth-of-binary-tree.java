@@ -25,6 +25,13 @@ class Solution {
         int x=maxDepth(root.left);
         int y=maxDepth(root.right);
 
+        if(root.left==null){
+            return y+1;
+        }
+        if(root.right==null){
+            return x+1;
+        }
+
         return Math.max(x,y)+1;
         
     }
