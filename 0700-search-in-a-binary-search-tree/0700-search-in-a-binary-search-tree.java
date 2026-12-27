@@ -1,26 +1,35 @@
-
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
 class Solution {
-    public static TreeNode search(TreeNode root, int val) {
-        if (root == null) {
+    public TreeNode searchBST(TreeNode root, int val) {
+        if(root==null){
             return null;
         }
-
-        if (root.val == val) {
+        if(root.val==val){
             return root;
         }
 
-        TreeNode leftResult = search(root.left, val);
-
-        if (leftResult != null) {
-            return leftResult;
+        if(root.val>val){
+            return searchBST(root.left,val);
         }
+    
+        return searchBST(root.right,val);
+        
 
-        TreeNode rightResult = search(root.right, val);
 
-        return rightResult;
-    }
-
-    public TreeNode searchBST(TreeNode root, int val) {
-        return search(root, val);
+        
     }
 }
