@@ -1,24 +1,49 @@
+
 class Solution {
+
+    public static TreeNode check(TreeNode root) {
+        while (root.right != null) {
+            root = root.right;
+        }
+        return root;
+    }
+
     public TreeNode deleteNode(TreeNode root, int key) {
-        if (root == null) return null;
 
-        if (key < root.val) {
-            root.left = deleteNode(root.left, key);
+        if (root == null) {
+            return null;
         }
-        else if (key > root.val) {
-            root.right = deleteNode(root.right, key);
-        }
-        else {
-            if (root.left == null) return root.right;
-            if (root.right == null) return root.left;
 
-            TreeNode temp = root.right;
-            while (temp.left != null) {
-                temp = temp.left;
+        if (root.val == key) {
+
+      
+            if (root.left == null && root.right == null) {
+                return null;
             }
 
-            root.val = temp.val;
-            root.right = deleteNode(root.right, temp.val);
+          
+            if (root.left == null) {
+                return root.right;
+            }
+
+       
+            if (root.right == null) {
+                return root.left;
+            }
+
+          
+            TreeNode next = check(root.left);
+
+            root.val = next.val;
+
+            root.left = deleteNode(root.left, next.val);
+
+        }
+        else if (root.val > key) {
+            root.left = deleteNode(root.left, key);
+        }
+        else {
+            root.right = deleteNode(root.right, key);
         }
 
         return root;
